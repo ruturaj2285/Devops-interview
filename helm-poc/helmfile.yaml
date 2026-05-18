@@ -1,0 +1,41 @@
+environments:
+  dev:
+    values:
+      - envs/dev.yaml
+  staging:
+    values:
+      - envs/staging.yaml
+  prod:
+    values:
+      - envs/prod.yaml
+
+releases:
+  - name: auth-service
+    chart: ./charts/generic-service
+    values:
+      - services/auth-service.yaml
+      - envs/{{ .Environment.Name }}.yaml
+
+  - name: payment-service
+    chart: ./charts/generic-service
+    values:
+      - services/payment-service.yaml
+      - envs/{{ .Environment.Name }}.yaml
+
+  - name: notification-service
+    chart: ./charts/generic-service
+    values:
+      - services/notification-service.yaml
+      - envs/{{ .Environment.Name }}.yaml
+
+  - name: user-service
+    chart: ./charts/generic-service
+    values:
+      - services/user-service.yaml
+      - envs/{{ .Environment.Name }}.yaml
+
+  - name: order-service
+    chart: ./charts/generic-service
+    values:
+      - services/order-service.yaml
+      - envs/{{ .Environment.Name }}.yaml

@@ -1,0 +1,11 @@
+appName: notification-service
+image:
+  repository: myregistry/notification-service
+  tag: "v1.8.0"
+service:
+  port: 80
+  targetPort: 9003
+env:
+  APP_ENV: "production"
+  LOG_LEVEL: "info"
+  SERVICE_NAME: "notification-service"

@@ -1,0 +1,11 @@
+appName: auth-service
+image:
+  repository: myregistry/auth-service
+  tag: "v3.1.0"
+service:
+  port: 80
+  targetPort: 9001
+env:
+  APP_ENV: "production"
+  LOG_LEVEL: "warn"
+  SERVICE_NAME: "auth-service"

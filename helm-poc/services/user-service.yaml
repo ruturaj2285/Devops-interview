@@ -1,0 +1,11 @@
+appName: user-service
+image:
+  repository: myregistry/user-service
+  tag: "v4.0.2"
+service:
+  port: 80
+  targetPort: 9004
+env:
+  APP_ENV: "production"
+  LOG_LEVEL: "warn"
+  SERVICE_NAME: "user-service"

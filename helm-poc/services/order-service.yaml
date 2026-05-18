@@ -1,0 +1,11 @@
+appName: order-service
+image:
+  repository: myregistry/order-service
+  tag: "v2.1.5"
+service:
+  port: 80
+  targetPort: 9005
+env:
+  APP_ENV: "production"
+  LOG_LEVEL: "info"
+  SERVICE_NAME: "order-service"

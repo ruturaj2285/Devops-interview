@@ -1,0 +1,11 @@
+appName: payment-service
+image:
+  repository: myregistry/payment-service
+  tag: "v2.4.1"
+service:
+  port: 80
+  targetPort: 9002
+env:
+  APP_ENV: "production"
+  LOG_LEVEL: "warn"
+  SERVICE_NAME: "payment-service"
